@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trending News</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 50px #000;
+}
+
+.top {
+  background: #c90016;
+  padding: 13px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.content {
+  padding: 22px;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  background: #3b1116;
+  color: #ff5262;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 17px;
+}
+
+h1 {
+  font-size: 29px;
+  line-height: 1.2;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+h1 span {
+  color: #ff263e;
+}
+
+.description {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+}
+
+.image {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #333;
+  display: block;
+  margin-bottom: 22px;
+}
+
+.button {
+  display: block;
+  width: 100%;
+  padding: 17px;
+  border-radius: 9px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(100deg,#d90019,#ff344b);
+  box-shadow: 0 5px 22px #d9001940;
+  margin-bottom: 13px;
+}
+
+.secondary {
+  background: #242424;
+  border: 1px solid #444;
+  box-shadow: none;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  color: #666;
+  font-size: 11px;
+  border-top: 1px solid #292929;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="top">
+    BREAKING NEWS
+  </div>
+
+  <div class="content">
+
+    <div class="tag">TRENDING STORY</div>
+
+    <h1>
+      MUST <span>WATCH!</span><br>
+      School Incident Trending Online
+    </h1>
+
+    <p class="description">
+      A school-related incident has attracted attention
+      online. Read the latest available information.
+    </p>
+
+    <img
+      class="image"
+      src="https://i.postimg.cc/Y0hQMjsX/In-Shot-20261212-162310634.jpg"
+      alt="News story image"
+    >
+
+    <a href="#" class="button">
+      READ FULL STORY →
+    </a>
+
+    <a href="#" class="button secondary">
+      JOIN CHANNEL
+    </a>
+
+  </div>
+
+  <div class="footer">
+    © 2026 • NEWS & UPDATES
+  </div>
+
+</div>
+</body>
+</html>
